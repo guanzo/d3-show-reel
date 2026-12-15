@@ -1,0 +1,9 @@
+{
+  "steps": {
+    "gitignore": {
+      "answer": "applied",
+      "date": "2026-12-14",
+      "why": "Ignore file built by gitignore-setup (generic plus detected project kinds); committed 2026-12-14"
+    }
+  }
+}
