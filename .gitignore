@@ -1,2 +1,20 @@
 server.js
 /node_modules
+
+# From project setup (generic)
+.worktrees/
+.claude/worktrees/
+.orca/worktrees/
+.local/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+!.env.example
+
+# From project setup (node)
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
